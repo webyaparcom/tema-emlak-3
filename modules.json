@@ -334,7 +334,7 @@
       "index": 10,
       "desing": {
         "img": "emlak-ilan-mutfak.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "İlk evinize giden kısa yol",
           "en": "The short road to your first home",
@@ -515,7 +515,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "id": "pzvsqe",
@@ -702,7 +703,29 @@
         "kontrolText": "#ffffff",
         "karartma": "45%",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "yukseklik": 86,
+        "radius": "24px",
+        "eyebrow": {
+          "tr": "İlk ev · kiralık · satılık",
+          "en": "First home · rent · sale",
+          "ar": "أول منزل · إيجار · بيع"
+        },
+        "title": {
+          "tr": "Yuvanız bir randevu uzağınızda",
+          "en": "Your home is one appointment away",
+          "ar": "منزلك على بُعد موعد واحد"
+        },
+        "cta1": {
+          "tr": "İlanları gör",
+          "en": "Browse listings",
+          "ar": "تصفح الإعلانات"
+        },
+        "cta2": {
+          "tr": "Gösterim randevusu",
+          "en": "Book a viewing",
+          "ar": "احجز معاينة"
+        }
       },
       "data": [],
       "id": "l68o6r",
@@ -1988,7 +2011,7 @@
       "local": "body",
       "desing": {
         "img": "emlak-ilan-salon.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "ikon-liste",
         "name": {
           "tr": "Deniz manzaralı 3+1 daire — Kadıköy",
@@ -3545,7 +3568,7 @@
             "en": "Guides first-time buyers through financing and title-deed steps.",
             "ar": "ترافق مشتري المنزل الأول في خطوات التمويل وسند الملكية."
           },
-          "img": "emlak-danisman-1.webp",
+          "img": "/img/emlak-danisman-1.webp",
           "social": []
         },
         {
@@ -3564,7 +3587,7 @@
             "en": "Handles contracts and handover between tenants and landlords.",
             "ar": "يدير العقود والتسليم بين المستأجرين والمالكين."
           },
-          "img": "emlak-danisman-2.webp",
+          "img": "/img/emlak-danisman-2.webp",
           "social": []
         },
         {
