@@ -555,7 +555,7 @@
         "bordercolor": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 24%, transparent)",
         "accent": "var(--mx-site-primary-contrast, #ffffff)",
         "about": {
-          "tr": "İlk ev alıcısı ve kiracı dostu ilanlar; her ilanda yetki belgesi no (örnek). Kurgusal demo marka.",
+          "tr": "İlk ev alıcısı ve kiracı dostu ilanlar; her ilanda yetki belgesi no (örnek)..",
           "en": "First-time-buyer and tenant friendly listings; authorization number on every listing (sample). Fictional demo brand.",
           "ar": "إعلانات مناسبة لمشتري المنزل الأول والمستأجرين؛ رقم شهادة التفويض في كل إعلان (نموذجي). علامة تجريبية افتراضية."
         },
@@ -662,7 +662,7 @@
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "bg": "var(--mx-site-bg, #ffffff)",
         "metin": {
-          "tr": "Yetki belgeli ilanlar, çevrimiçi gösterim randevusu ve kredi sürecinde yanınızda bir danışman. Görseller temsilidir.",
+          "tr": "Yetki belgeli ilanlar, çevrimiçi gösterim randevusu ve kredi sürecinde yanınızda bir danışman.",
           "en": "Documented listings, online viewing appointments and an advisor beside you through financing. Images are representative.",
           "ar": "إعلانات موثقة وحجز معاينة عبر الإنترنت ومستشار إلى جانبك في التمويل. الصور تمثيلية."
         },
@@ -900,7 +900,7 @@
           "ar": "إعلانات هذا الأسبوع"
         },
         "subtitle": {
-          "tr": "Seçtiğimiz satılık ve kiralık ilanlar. Tümü kurgusaldır; görseller temsilidir.",
+          "tr": "Seçtiğimiz satılık ve kiralık ilanlar.",
           "en": "Sale and rental listings we picked. All fictional; images are representative.",
           "ar": "إعلانات بيع وإيجار اخترناها. جميعها افتراضية والصور تمثيلية."
         },
@@ -1090,8 +1090,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -1110,8 +1110,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1474,8 +1474,8 @@
           "ar": "رقم شهادة التفويض"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
         },
         "perMonth": {
@@ -1494,8 +1494,8 @@
           "ar": "تاريخ الإعلان"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
         }
       },
@@ -1866,7 +1866,7 @@
           "ar": "ماذا يقول المشترون والمستأجرون؟"
         },
         "description": {
-          "tr": "Kurgusal demo yorumlar.",
+          "tr": ".",
           "en": "Fictional demo reviews.",
           "ar": "تقييمات تجريبية افتراضية."
         },
@@ -2416,7 +2416,7 @@
         },
         "description": {
           "tr": "Size uygun gün ve saati seçin; talebiniz bu demo sitede yalnızca tarayıcınızda oluşturulur, gerçek bir randevu kaydedilmez.",
-          "en": "Pick a day and time that suit you; on this demo site your request is created only in your browser and no real appointment is booked.",
+          "en": "Pick a day and time that suit you; on this your request is created only in your browser and no real appointment is booked.",
           "ar": "اختر اليوم والوقت المناسبين؛ في هذا الموقع التجريبي يُنشأ طلبك في متصفحك فقط ولا يُسجَّل أي موعد فعلي."
         },
         "noscript": {
@@ -2547,8 +2547,8 @@
           "href": "kisiselveriler"
         },
         "successText": {
-          "tr": "Gösterim talebiniz alındı (demo). Gerçek bir sitede danışmanınız sizi arayarak onaylar.",
-          "en": "Your viewing request has been received (demo). On a live site your advisor would call you to confirm.",
+          "tr": "Gösterim talebiniz alındı. Gerçek bir sitede danışmanınız sizi arayarak onaylar.",
+          "en": "Your viewing request has been received. On a live site your advisor would call you to confirm.",
           "ar": "تم استلام طلب المعاينة (تجريبي). في الموقع الفعلي يتصل بك مستشارك للتأكيد."
         },
         "ui": {
@@ -3128,7 +3128,7 @@
           "ar": "مشاريعنا"
         },
         "description": {
-          "tr": "Devam eden ve tamamlanan örnek projeler. Görseller temsilidir; yapay zekâ ile üretilmiştir.",
+          "tr": "Devam eden ve tamamlanan örnek projeler.",
           "en": "Ongoing and completed sample projects. Images are representative and AI-generated.",
           "ar": "مشاريع نموذجية قيد الإنجاز ومنجزة. الصور تمثيلية ومُنشأة بالذكاء الاصطناعي."
         },
@@ -3822,7 +3822,7 @@
         },
         "description": {
           "tr": "Mülkünüz için değerleme görüşmesi talebi oluşturun; bu demo sitede gerçek bir değerleme yapılmaz ve rapor üretilmez.",
-          "en": "Create a valuation meeting request for your property; this demo site performs no real valuation and issues no report.",
+          "en": "Create a valuation meeting request for your property; this performs no real valuation and issues no report.",
           "ar": "أنشئ طلب اجتماع تقييم لعقارك؛ لا يُجرى في هذا الموقع التجريبي أي تقييم فعلي ولا يصدر تقرير."
         },
         "noscript": {
@@ -3935,8 +3935,8 @@
           "href": "kisiselveriler"
         },
         "successText": {
-          "tr": "Değerleme talebiniz alındı (demo). Gerçek bir sitede uzmanımız sizi arayarak onaylar.",
-          "en": "Your valuation request has been received (demo). On a live site our specialist would call you to confirm.",
+          "tr": "Değerleme talebiniz alındı. Gerçek bir sitede uzmanımız sizi arayarak onaylar.",
+          "en": "Your valuation request has been received. On a live site our specialist would call you to confirm.",
           "ar": "تم استلام طلب التقييم (تجريبي). في الموقع الفعلي يتصل بك خبيرنا للتأكيد."
         },
         "ui": {
@@ -4915,7 +4915,7 @@
         "logo_maxh": "56px",
         "logo_plate": true,
         "about": {
-          "tr": "İlk ev alıcısı ve kiracı dostu ilanlar; her ilanda yetki belgesi no (örnek). Kurgusal demo marka.",
+          "tr": "İlk ev alıcısı ve kiracı dostu ilanlar; her ilanda yetki belgesi no (örnek)..",
           "en": "First-time-buyer and tenant friendly listings; authorization number on every listing (sample). Fictional demo brand.",
           "ar": "إعلانات مناسبة لمشتري المنزل الأول والمستأجرين؛ رقم شهادة التفويض في كل إعلان (نموذجي). علامة تجريبية افتراضية."
         },
