@@ -1,7 +1,7 @@
 {
   "name": "Yuva Nokta",
   "short_name": "Yuva Nokta",
-  "description": "Yuva Nokta: ilk ev alıcısı ve kiracı dostu satılık-kiralık ilanlar; her ilanda yetki belgesi numarası, çevrimiçi gösterim randevusu. (Demo site)",
+  "description": "Yuva Nokta: ilk ev alıcısı ve kiracı dostu satılık-kiralık ilanlar; her ilanda yetki belgesi numarası, çevrimiçi gösterim randevusu. ()",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
